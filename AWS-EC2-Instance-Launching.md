@@ -1,5 +1,7 @@
 Go to AWS Management Console. Under services click on EC2.
 
+![firstpage](https://user-images.githubusercontent.com/79540472/109595574-b0e8e400-7ac9-11eb-8efb-ce603596892c.png)
+
 ![EC2 page1](https://user-images.githubusercontent.com/79540472/109595105-b8f45400-7ac8-11eb-8abd-78bf3f7b70f0.png)
 
 ![EC2 page2](https://user-images.githubusercontent.com/79540472/109595139-ca3d6080-7ac8-11eb-9231-cc9ea7879e7a.png)
