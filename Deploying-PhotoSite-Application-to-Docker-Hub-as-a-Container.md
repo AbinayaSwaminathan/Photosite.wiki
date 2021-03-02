@@ -2,7 +2,9 @@ Follow the below steps to push the image to the docker hub. Give these commands 
 Creating, running, and pushing image:
 
 docker build -t abinaya1604/photosite:photositeapp .
+
 docker run abinaya1604/photosite:photositeapp
+
 docker push abinaya1604/photosite:photositeapp
 
 ![page1](https://user-images.githubusercontent.com/79540472/109596913-03c39b00-7acc-11eb-9bc9-0e6f213146d8.png)
@@ -14,8 +16,11 @@ docker push abinaya1604/photosite:photositeapp
 Once it gets pushed into dockerhub->tags then Build and run the image using these commands
 
 docker-compose build
+
 docker-compose run web rails db:create db:migrate
+
 docker-compose up
+
 ![page4](https://user-images.githubusercontent.com/79540472/109597151-851b2d80-7acc-11eb-88f3-3f5b0d922081.png)
 
 ![page5](https://user-images.githubusercontent.com/79540472/109597196-9b28ee00-7acc-11eb-953b-ba9cd854b6c1.png)
