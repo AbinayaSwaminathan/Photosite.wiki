@@ -23,4 +23,10 @@ URL to YouTube Video (that features going over how you created your EC2 configur
 Creating a Docker Image locally:
   Youtube link for local docker creation:  Dockerize Photosite Application:
 
-![](https://github.com/AbinayaSwaminathan/Photosite/Users.png)
+SECTION 2 : Demonstration of Application working -Successfully deployed via Docker & runs
+
+URL showing Deploying photosite as a docker container:https://github.com/AbinayaSwaminathan/Photosite/wiki/Deploying-PhotoSite-Application-to-Docker-Hub-as-a-Container
+
+Screenshots of Photosite Application : https://github.com/arunampalli/PhotoSite/wiki/PhotoSite-Application-Screenshots-from-AWS-EC2
+
+Showing the usage inside the Amazon AWS console: https://github.com/arunampalli/PhotoSite/wiki/Usage-inside-the-Amazon-AWS-console-and-Discussing-EC2-Versus-Elastic-BeanStalk
