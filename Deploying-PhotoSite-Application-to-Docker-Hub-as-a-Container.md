@@ -26,7 +26,7 @@ docker-compose up
 ![page5](https://user-images.githubusercontent.com/79540472/109597196-9b28ee00-7acc-11eb-953b-ba9cd854b6c1.png)
 
 We can run and open PhotoSite app from docker desktop as well.
-![page6](https://user-images.githubusercontent.com/79540472/109597922-112d5500-7acd-11eb-806e-906ac875da8d.png)
+![page6](https://user-images.githubusercontent.com/79540472/109598245-c19b5900-7acd-11eb-8361-da46e85ebca2.png)
 
 Open dockerhub in web browser and see PhotoSite repository-> tags tab. Now, you must be able to see photositeapp
  image : https://hub.docker.com/repository/docker/abinaya1604/photosite
