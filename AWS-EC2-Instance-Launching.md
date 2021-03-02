@@ -20,4 +20,8 @@ Go to AWS Management Console. Under services click on EC2.
 4. Click "Download a Key pair" which is of .pem file format and save it safely.
 ![EC2 page7](https://user-images.githubusercontent.com/79540472/109595270-083a8480-7ac9-11eb-9c42-4acadda317de.png)
 
+5. The instance is successfully launched
+![EC2 page9](https://user-images.githubusercontent.com/79540472/109596376-f8bc3b00-7aca-11eb-89b6-f12abba142cd.png)
+
+
 
