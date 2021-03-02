@@ -16,17 +16,15 @@ Following URLs are created:
 localhost:3000/user/index - displays a list of all users in the database.
 localhost:3000/user/photo/id – return a web page displaying all of the photos belonging to that user.
 
-https://github.com/AbinayaSwaminathan/Photosite/wiki/Section-1:
+https://github.com/AbinayaSwaminathan/Photosite/wiki/Section-1
 
-URL to YouTube Video (that features going over how you created your EC2 configured instance): 
+URL to YouTube Video (that features going over how you created your EC2 configured instance): *********
+
 URL showing launch of EC2 instance: https://github.com/AbinayaSwaminathan/Photosite/wiki/AWS-EC2-Instance-Launching
-Creating a Docker Image locally: 
-  Youtube link for local docker creation:  Dockerize Photosite Application:
 
-SECTION 2 : Demonstration of Application working -Successfully deployed via Docker & runs
+Creating a Docker Image locally: https://github.com/AbinayaSwaminathan/Photosite/wiki/Deploying-PhotoSite-Application-to-Docker-Hub-as-a-Container
 
-URL showing Deploying photosite as a docker container:https://github.com/AbinayaSwaminathan/Photosite/wiki/Deploying-PhotoSite-Application-to-Docker-Hub-as-a-Container
+Youtube link for local docker creation: *******
 
-Screenshots of Photosite Application : https://github.com/arunampalli/PhotoSite/wiki/PhotoSite-Application-Screenshots-from-AWS-EC2
 
-Showing the usage inside the Amazon AWS console: https://github.com/arunampalli/PhotoSite/wiki/Usage-inside-the-Amazon-AWS-console-and-Discussing-EC2-Versus-Elastic-BeanStalk
+
