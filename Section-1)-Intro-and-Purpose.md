@@ -18,7 +18,7 @@ localhost:3000/user/photo/id – return a web page displaying all of the photos 
 
 https://github.com/AbinayaSwaminathan/Photosite/wiki/URL-Working-on-localhost-with-Screenshots
 
-URL to YouTube Video (that features going over how you created your EC2 configured instance): *********
+URL to YouTube Video (that features going over how you created your EC2 configured instance): https://youtu.be/izlB28BRSg8
 
 URL showing launch of EC2 instance: https://github.com/AbinayaSwaminathan/Photosite/wiki/AWS-EC2-Instance-Launching
 
