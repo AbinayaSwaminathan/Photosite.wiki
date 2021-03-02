@@ -20,7 +20,4 @@ Go to AWS Management Console. Under services click on EC2.
 4. Click "Download a Key pair" which is of .pem file format and save it safely.
 ![EC2 page7](https://user-images.githubusercontent.com/79540472/109595270-083a8480-7ac9-11eb-9c42-4acadda317de.png)
 
-![EC2 page8](https://user-images.githubusercontent.com/79540472/109595290-125c8300-7ac9-11eb-9635-fa14a763c8ca.png)
-
-![EC2 page9](https://user-images.githubusercontent.com/79540472/109595305-1ab4be00-7ac9-11eb-8892-873f27daa6f2.png)
 
