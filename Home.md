@@ -15,6 +15,9 @@ Creating Photo-site Application on local desktop using Rubymine ide
 Following URLs are created:
 localhost:3000/user/index - displays a list of all users in the database.
 localhost:3000/user/photo/id – return a web page displaying all of the photos belonging to that user.
+
+https://github.com/AbinayaSwaminathan/Photosite/wiki/Section-1:
+
 URL to YouTube Video to create the application on RubyMine and how to run it on the local host
 URL to YouTube Video (that features going over how you created your EC2 configured instance): 
 Creating a Docker Image locally:
