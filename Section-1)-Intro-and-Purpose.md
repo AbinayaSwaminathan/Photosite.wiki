@@ -24,7 +24,7 @@ URL showing launch of EC2 instance: https://github.com/AbinayaSwaminathan/Photos
 
 Creating a Docker Image locally: https://github.com/AbinayaSwaminathan/Photosite/wiki/Deploying-PhotoSite-Application-to-Docker-Hub-as-a-Container
 
-Youtube link for local docker creation: *******
+Youtube link for local docker creation: https://youtu.be/4ng5KxV2fdc
 
 
 
