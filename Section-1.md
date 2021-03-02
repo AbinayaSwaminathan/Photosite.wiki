@@ -18,9 +18,9 @@ localhost:3000/user/photo/id – return a web page displaying all of the photos 
 
 https://github.com/AbinayaSwaminathan/Photosite/wiki/Section-1:
 
-URL to YouTube Video to create the application on RubyMine and how to run it on the local host
 URL to YouTube Video (that features going over how you created your EC2 configured instance): 
-Creating a Docker Image locally:
+URL showing launch of EC2 instance: https://github.com/AbinayaSwaminathan/Photosite/wiki/AWS-EC2-Instance-Launching
+Creating a Docker Image locally: 
   Youtube link for local docker creation:  Dockerize Photosite Application:
 
 SECTION 2 : Demonstration of Application working -Successfully deployed via Docker & runs
