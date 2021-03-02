@@ -16,7 +16,7 @@ Following URLs are created:
 localhost:3000/user/index - displays a list of all users in the database.
 localhost:3000/user/photo/id – return a web page displaying all of the photos belonging to that user.
 
-https://github.com/AbinayaSwaminathan/Photosite/wiki/Section-1-URL-Working-on-localhost-with-Screenshots
+https://github.com/AbinayaSwaminathan/Photosite/wiki/URL-Working-on-localhost-with-Screenshots
 
 URL to YouTube Video (that features going over how you created your EC2 configured instance): *********
 
