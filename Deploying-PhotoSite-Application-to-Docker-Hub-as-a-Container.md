@@ -32,4 +32,13 @@ Open dockerhub in web browser and see PhotoSite repository-> tags tab. Now, you 
  image : https://hub.docker.com/repository/docker/abinaya1604/photosite
 ![page7](https://user-images.githubusercontent.com/79540472/109597999-35893180-7acd-11eb-84f6-965c4e41088a.png)
 
+![Users](https://user-images.githubusercontent.com/79540472/109616692-5613b480-7aea-11eb-830f-9d9707ee43de.png)
+![Photos](https://user-images.githubusercontent.com/79540472/109616746-6461d080-7aea-11eb-8d17-a0f67428584f.png)
+![Photos2](https://user-images.githubusercontent.com/79540472/109616754-66c42a80-7aea-11eb-9187-f0a796369d06.png)
+![photos3](https://user-images.githubusercontent.com/79540472/109616761-688dee00-7aea-11eb-81e1-7061a618ad41.png)
+![photos4](https://user-images.githubusercontent.com/79540472/109616764-69268480-7aea-11eb-958f-7a9fcc445769.png)
+![photos5](https://user-images.githubusercontent.com/79540472/109616774-6b88de80-7aea-11eb-9181-a2aae0d64411.png)
+![photos6](https://user-images.githubusercontent.com/79540472/109616787-6f1c6580-7aea-11eb-825e-ae6b6a92a571.png)
+
+
 
