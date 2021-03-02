@@ -1,6 +1,6 @@
 What happens when you reboot an instance and what can you do?
 
-Answer and Solution: When we reboot an instance, the IP address changes. So create an Elastic IP.
+When we reboot an instance, the IP address changes. So create an Elastic IP and associate the allocated IP to the photosite EC2 instance
 
 ![page10](https://user-images.githubusercontent.com/79540472/109605366-e85f8c80-7ad9-11eb-9566-82318a8ea988.png)
 
