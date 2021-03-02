@@ -1,0 +1,20 @@
+Go to AWS Management Console. Under services click on EC2.
+
+![EC2 page1](https://user-images.githubusercontent.com/79540472/109595105-b8f45400-7ac8-11eb-8abd-78bf3f7b70f0.png)
+
+![EC2 page2](https://user-images.githubusercontent.com/79540472/109595139-ca3d6080-7ac8-11eb-9231-cc9ea7879e7a.png)
+
+![EC2 page 3](https://user-images.githubusercontent.com/79540472/109595157-d3c6c880-7ac8-11eb-8783-b9914059a7c2.png)
+
+![EC2 page4](https://user-images.githubusercontent.com/79540472/109595183-de815d80-7ac8-11eb-8cb3-19278af52115.png)
+
+![EC2 page5](https://user-images.githubusercontent.com/79540472/109595211-eb9e4c80-7ac8-11eb-8bcd-a89926f384e3.png)
+
+![EC2 page6](https://user-images.githubusercontent.com/79540472/109595228-f78a0e80-7ac8-11eb-97f2-29be9a7d52bc.png)
+
+![EC2 page7](https://user-images.githubusercontent.com/79540472/109595270-083a8480-7ac9-11eb-9c42-4acadda317de.png)
+
+![EC2 page8](https://user-images.githubusercontent.com/79540472/109595290-125c8300-7ac9-11eb-9635-fa14a763c8ca.png)
+
+![EC2 page9](https://user-images.githubusercontent.com/79540472/109595305-1ab4be00-7ac9-11eb-8892-873f27daa6f2.png)
+
