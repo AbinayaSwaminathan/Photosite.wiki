@@ -1,9 +1,12 @@
 Go to AWS Management Console. Under services click on EC2.
 
+1.Click "Launch Instances" click next until you reach selecting security group
 ![firstpage](https://user-images.githubusercontent.com/79540472/109595574-b0e8e400-7ac9-11eb-8efb-ce603596892c.png)
 
+2.Select "Amazon Linux 2 AMI" which is of free tier and choose instance type as t2.micro which is again free tier.
 ![EC2 page1](https://user-images.githubusercontent.com/79540472/109595105-b8f45400-7ac8-11eb-8abd-78bf3f7b70f0.png)
 
+3.
 ![EC2 page2](https://user-images.githubusercontent.com/79540472/109595139-ca3d6080-7ac8-11eb-9231-cc9ea7879e7a.png)
 
 ![EC2 page 3](https://user-images.githubusercontent.com/79540472/109595157-d3c6c880-7ac8-11eb-8783-b9914059a7c2.png)
