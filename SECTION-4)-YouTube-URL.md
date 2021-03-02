@@ -1,5 +1,5 @@
 1) show setup of EC2 instance with Ruby on Rails
-3) show AWS console where deploy EC2 instance
+3) show AWS console where we deploy EC2 instance
 
 https://youtu.be/izlB28BRSg8
 
